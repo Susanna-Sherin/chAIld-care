@@ -1,0 +1,135 @@
+
+.reminder-dashboard {
+  background: #ffffff;
+  padding: 28px;
+  margin: 25px 0;
+  border-radius: 14px;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.07);
+}
+
+.reminder-heading {
+  margin-bottom: 24px;
+}
+
+.reminder-heading h2 {
+  color: #49375e;
+  margin-bottom: 8px;
+}
+
+.reminder-heading p {
+  color: #777;
+}
+
+.reminder-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 600px;
+  padding: 22px;
+  background: #faf7fc;
+  border-radius: 12px;
+}
+
+.reminder-form h3,
+.reminder-list h3 {
+  color: #49375e;
+  margin-bottom: 8px;
+}
+
+.reminder-form label {
+  font-weight: 600;
+  color: #444;
+}
+
+.reminder-form input,
+.reminder-form textarea,
+.reminder-form select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.reminder-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.reminder-form button,
+.reminder-actions button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.reminder-form button {
+  background: #8061a8;
+  color: white;
+}
+
+.reminder-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.reminder-list {
+  margin-top: 28px;
+}
+
+.reminder-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  margin-top: 14px;
+  background: #faf7fc;
+  border-left: 4px solid #8061a8;
+  border-radius: 9px;
+}
+
+.reminder-card h4 {
+  color: #49375e;
+  margin-bottom: 8px;
+}
+
+.reminder-card p {
+  color: #666;
+  margin: 5px 0;
+}
+
+.reminder-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.reminder-actions button:first-child {
+  background: #e4d8f2;
+  color: #49375e;
+}
+
+.reminder-actions button:last-child {
+  background: #f8dddd;
+  color: #a52d2d;
+}
+
+.reminder-error {
+  color: #c62828;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+  .reminder-dashboard {
+    padding: 18px;
+  }
+
+  .reminder-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

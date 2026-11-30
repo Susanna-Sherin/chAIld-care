@@ -1,0 +1,120 @@
+
+.pregnancy-dashboard {
+  margin: 28px 0;
+  padding: 26px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.pregnancy-heading h2 {
+  margin: 0 0 8px;
+  color: #243b35;
+  font-size: 24px;
+}
+
+.pregnancy-heading p {
+  color: #687872;
+  font-size: 14px;
+}
+
+.pregnancy-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.pregnancy-status span {
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #e5f5ed;
+  color: #25866b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pregnancy-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.pregnancy-card {
+  padding: 20px;
+  border: 1px solid #e6eee8;
+  border-radius: 12px;
+  background: #fbfdfb;
+}
+
+.pregnancy-card h3 {
+  margin: 0 0 14px;
+  color: #52645b;
+  font-size: 15px;
+}
+
+.pregnancy-card strong {
+  display: block;
+  color: #25866b;
+  font-size: 32px;
+}
+
+.pregnancy-card p {
+  margin-top: 8px;
+  color: #84928b;
+  font-size: 13px;
+}
+
+.pregnancy-card .delivery-date {
+  font-size: 20px;
+}
+
+.pregnancy-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 450px;
+  margin-top: 24px;
+}
+
+.pregnancy-form h3 {
+  color: #344b43;
+}
+
+.pregnancy-form label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pregnancy-form input {
+  padding: 12px;
+  border: 1px solid #dce5df;
+  border-radius: 8px;
+}
+
+.pregnancy-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #25866b;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.pregnancy-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pregnancy-error {
+  margin-top: 14px;
+  color: #c0392b;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .pregnancy-cards {
+    grid-template-columns: 1fr;
+  }
+}

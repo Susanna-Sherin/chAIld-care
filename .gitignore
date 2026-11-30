@@ -1,19 +1,38 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/postgres.env
+
 # Python
 __pycache__/
 *.py[cod]
-
-# Virtual environment
+*.pyo
+.pytest_cache/
+.coverage
+venv/
 .venv/
 
-# Environment variables / secrets
-.env
-
-# Django
+# Local databases and generated data
+*.sqlite3
+*.sqlite3-journal
 db.sqlite3
+celerybeat-schedule*
+media/
+staticfiles/
 
-# VS Code
+# Frontend dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Editor and operating system files
 .vscode/
-
-# OS files
+.idea/
 .DS_Store
 Thumbs.db

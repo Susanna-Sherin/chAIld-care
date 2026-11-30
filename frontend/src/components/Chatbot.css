@@ -1,0 +1,133 @@
+
+.chatbot {
+  margin: 28px 0;
+  padding: 26px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.chatbot-heading h2 {
+  margin: 0 0 8px;
+  color: #243b35;
+  font-size: 24px;
+}
+
+.chatbot-heading p {
+  color: #687872;
+  font-size: 14px;
+}
+
+.chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 180px;
+  max-height: 400px;
+  overflow-y: auto;
+  margin-top: 22px;
+  padding: 18px;
+  border: 1px solid #e6eee8;
+  border-radius: 12px;
+  background: #fbfdfb;
+}
+
+.chat-message {
+  max-width: 80%;
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.chat-message strong {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+}
+
+.chat-message p {
+  color: #43564d;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.ai-message {
+  align-self: flex-start;
+  background: #edf6ef;
+}
+
+.user-message {
+  align-self: flex-end;
+  background: #e8f2fa;
+}
+
+.chat-empty,
+.chat-loading {
+  color: #84928b;
+  font-size: 14px;
+}
+
+.chat-input-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.chat-input-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #dce5df;
+  border-radius: 8px;
+  outline: none;
+}
+
+.chat-input-form input:focus {
+  border-color: #25866b;
+}
+
+.chat-input-form button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #25866b;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chat-input-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.chat-error {
+  margin-top: 12px;
+  color: #c0392b;
+  font-size: 14px;
+}
+
+.chat-disclaimer {
+  margin-top: 18px;
+  color: #84928b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .chatbot {
+    padding: 20px;
+  }
+
+  .chat-message {
+    max-width: 95%;
+  }
+
+  .chat-input-form {
+    flex-direction: column;
+  }
+
+  .chat-input-form button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,124 @@
+
+.baby-dashboard {
+  margin: 28px 0;
+  padding: 26px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.baby-heading h2 {
+  margin: 0 0 8px;
+  color: #243b35;
+  font-size: 24px;
+}
+
+.baby-heading p {
+  color: #687872;
+  font-size: 14px;
+}
+
+.baby-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.baby-card {
+  padding: 20px;
+  border: 1px solid #e6eee8;
+  border-radius: 12px;
+  background: #fbfdfb;
+}
+
+.baby-card h3 {
+  margin: 0 0 14px;
+  color: #25866b;
+  font-size: 20px;
+}
+
+.baby-card p {
+  margin: 9px 0;
+  color: #52645b;
+  font-size: 14px;
+}
+
+.baby-age {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #e6eee8;
+}
+
+.baby-age strong {
+  color: #25866b;
+  font-size: 25px;
+}
+
+.baby-age span {
+  color: #84928b;
+  font-size: 12px;
+}
+
+.baby-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 450px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #e6eee8;
+}
+
+.baby-form h3 {
+  margin: 0 0 8px;
+  color: #344b43;
+}
+
+.baby-form label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.baby-form input,
+.baby-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce5df;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.baby-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #25866b;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.baby-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.baby-error {
+  margin-top: 14px;
+  color: #c0392b;
+  font-size: 14px;
+}
+
+.baby-empty {
+  margin-top: 20px;
+  color: #687872;
+}
+
+@media (max-width: 600px) {
+  .baby-dashboard {
+    padding: 20px;
+  }
+}

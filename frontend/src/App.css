@@ -1,0 +1,198 @@
+
+.app {
+  min-height: 100vh;
+  background: #f7f9f7;
+}
+
+.app-header {
+  padding: 22px 6%;
+  background: #ffffff;
+  border-bottom: 1px solid #e8eee9;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #25866b;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.brand-icon {
+  font-size: 32px;
+}
+
+.app-header p {
+  margin-top: 5px;
+  color: #687872;
+  font-size: 14px;
+}
+
+.login-container {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+.login-icon {
+  color: #25866b;
+  font-size: 42px;
+  text-align: center;
+}
+
+.login-card h1 {
+  margin: 12px 0;
+  text-align: center;
+  font-size: 28px;
+  color: #243b35;
+}
+
+.login-description {
+  margin-bottom: 26px;
+  text-align: center;
+  color: #687872;
+  font-size: 14px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-card label {
+  margin-top: 8px;
+  color: #344b43;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #dce5df;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.login-card input:focus {
+  outline: 2px solid #9ad3bd;
+  border-color: #25866b;
+}
+
+.login-card form button,
+.logout-button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #25866b;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-card form button {
+  margin-top: 14px;
+}
+
+.login-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-error {
+  color: #c0392b;
+  font-size: 14px;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 24px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.dashboard-header h1 {
+  margin: 0 0 8px;
+  color: #243b35;
+  font-size: 30px;
+}
+
+.dashboard-header p {
+  color: #687872;
+}
+
+.logout-button {
+  background: #52645b;
+}
+
+.app-footer {
+  padding: 22px;
+  text-align: center;
+  color: #687872;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .dashboard-header {
+    align-items: flex-start;
+  }
+
+  .dashboard-header h1 {
+    font-size: 23px;
+  }
+
+  .login-card {
+    padding: 26px 20px;
+  }
+}
+
+
+.auth-switch {
+  margin-top: 20px;
+  text-align: center;
+  color: #687872;
+  font-size: 14px;
+}
+
+.auth-switch-button {
+  border: none;
+  background: none;
+  color: #25866b;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-switch-button:hover {
+  text-decoration: underline;
+}
+
+.login-card {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.login-card input {
+  min-height: 42px;
+}

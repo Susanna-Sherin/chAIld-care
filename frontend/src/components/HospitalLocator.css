@@ -1,0 +1,80 @@
+
+.hospital-locator {
+  width: 100%;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.hospital-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.hospital-header h2 {
+  margin: 0 0 8px;
+  color: #243b35;
+  font-size: 24px;
+}
+
+.hospital-header p {
+  margin: 0;
+  color: #687872;
+}
+
+.hospital-header button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #25866b;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hospital-header button:hover {
+  background: #196d55;
+}
+
+.hospital-header button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hospital-count {
+  margin-bottom: 14px;
+  color: #25866b;
+  font-weight: 600;
+}
+
+.hospital-error {
+  color: #c0392b;
+  margin: 12px 0;
+}
+
+.hospital-map {
+  width: 100%;
+  height: 480px;
+  border-radius: 12px;
+  z-index: 1;
+}
+
+@media (max-width: 650px) {
+  .hospital-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hospital-header button {
+    width: 100%;
+  }
+
+  .hospital-map {
+    height: 380px;
+  }
+}
